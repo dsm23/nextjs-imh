@@ -46,7 +46,7 @@ jobs:
       (${{ matrix.shardIndex[0] }}, ${{ matrix.shardTotal }})
 
     container:
-      image: mcr.microsoft.com/playwright:v1.61.0@sha256:57b65fdc9ceabe0ef613124c7bbe2babcf9362c4d85e382fe3b03604e84b428a
+      image: mcr.microsoft.com/playwright:v1.66.0@sha256:b12142793c89073ba625e38174cb5b5b3229b67ab03748cba8e304acf352029b
       options: --user 1001
     steps:
       - name: Git checkout
